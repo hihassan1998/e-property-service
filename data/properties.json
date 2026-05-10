@@ -1,23 +1,212 @@
 [
-  {
-    "id": 1,
-    "title": "Modern Apartment Stockholm",
-    "price": 250000,
-    "location": "Stockholm",
-    "area": 80
-  },
-  {
-    "id": 2,
-    "title": "Villa Gothenburg",
-    "price": 450000,
-    "location": "Gothenburg",
-    "area": 140
-  },
-  {
-    "id": 3,
-    "title": "City Studio Malmö",
-    "price": 180000,
-    "location": "Malmö",
-    "area": 45
-  }
+    {
+        "id": 1,
+        "title": "Modern Apartment Stockholm",
+        "price": 250000,
+        "location": "Stockholm",
+        "area": 80
+    },
+    {
+        "id": 2,
+        "title": "Villa Gothenburg",
+        "price": 450000,
+        "location": "Gothenburg",
+        "area": 140
+    },
+    {
+        "id": 3,
+        "title": "City Studio Malmö",
+        "price": 180000,
+        "location": "Malmö",
+        "area": 45
+    },
+    {
+        "id": 4,
+        "title": "Cozy Flat Uppsala",
+        "price": 220000,
+        "location": "Uppsala",
+        "area": 60
+    },
+    {
+        "id": 5,
+        "title": "Lake House Västerås",
+        "price": 520000,
+        "location": "Västerås",
+        "area": 160
+    },
+    {
+        "id": 6,
+        "title": "Penthouse Stockholm Central",
+        "price": 750000,
+        "location": "Stockholm",
+        "area": 120
+    },
+    {
+        "id": 7,
+        "title": "Beach House Helsingborg",
+        "price": 610000,
+        "location": "Helsingborg",
+        "area": 150
+    },
+    {
+        "id": 8,
+        "title": "Small Cabin Kiruna",
+        "price": 130000,
+        "location": "Kiruna",
+        "area": 40
+    },
+    {
+        "id": 9,
+        "title": "Luxury Villa Malmö",
+        "price": 800000,
+        "location": "Malmö",
+        "area": 200
+    },
+    {
+        "id": 10,
+        "title": "Downtown Flat Gothenburg",
+        "price": 300000,
+        "location": "Gothenburg",
+        "area": 75
+    },
+    {
+        "id": 11,
+        "title": "Family House Lund",
+        "price": 400000,
+        "location": "Lund",
+        "area": 130
+    },
+    {
+        "id": 12,
+        "title": "Student Studio Stockholm",
+        "price": 170000,
+        "location": "Stockholm",
+        "area": 35
+    },
+    {
+        "id": 13,
+        "title": "Countryside Villa Örebro",
+        "price": 380000,
+        "location": "Örebro",
+        "area": 155
+    },
+    {
+        "id": 14,
+        "title": "Harbor Apartment Göteborg",
+        "price": 410000,
+        "location": "Gothenburg",
+        "area": 90
+    },
+    {
+        "id": 15,
+        "title": "Compact Studio Umeå",
+        "price": 160000,
+        "location": "Umeå",
+        "area": 38
+    },
+    {
+        "id": 16,
+        "title": "Luxury Penthouse Malmö",
+        "price": 920000,
+        "location": "Malmö",
+        "area": 210
+    },
+    {
+        "id": 17,
+        "title": "Forest Cabin Dalarna",
+        "price": 210000,
+        "location": "Dalarna",
+        "area": 70
+    },
+    {
+        "id": 18,
+        "title": "Urban Loft Stockholm",
+        "price": 540000,
+        "location": "Stockholm",
+        "area": 95
+    },
+    {
+        "id": 19,
+        "title": "Seaside Villa Trelleborg",
+        "price": 670000,
+        "location": "Trelleborg",
+        "area": 180
+    },
+    {
+        "id": 20,
+        "title": "Minimalist Studio Lund",
+        "price": 190000,
+        "location": "Lund",
+        "area": 40
+    },
+    {
+        "id": 21,
+        "title": "Big Family Home Uppsala",
+        "price": 480000,
+        "location": "Uppsala",
+        "area": 170
+    },
+    {
+        "id": 22,
+        "title": "City Apartment Växjö",
+        "price": 260000,
+        "location": "Växjö",
+        "area": 85
+    },
+    {
+        "id": 23,
+        "title": "Lakefront Cabin Mora",
+        "price": 230000,
+        "location": "Mora",
+        "area": 65
+    },
+    {
+        "id": 24,
+        "title": "Modern Condo Stockholm",
+        "price": 610000,
+        "location": "Stockholm",
+        "area": 110
+    },
+    {
+        "id": 25,
+        "title": "Student Housing Linköping",
+        "price": 150000,
+        "location": "Linköping",
+        "area": 30
+    },
+    {
+        "id": 26,
+        "title": "Luxury Villa Gothenburg Archipelago",
+        "price": 980000,
+        "location": "Gothenburg",
+        "area": 240
+    },
+    {
+        "id": 27,
+        "title": "Budget Studio Malmö",
+        "price": 140000,
+        "location": "Malmö",
+        "area": 32
+    },
+    {
+        "id": 28,
+        "title": "Suburban House Halmstad",
+        "price": 360000,
+        "location": "Halmstad",
+        "area": 125
+    },
+    {
+        "id": 29,
+        "title": "Penthouse Uppsala Center",
+        "price": 700000,
+        "location": "Uppsala",
+        "area": 135
+    },
+    {
+        "id": 30,
+        "title": "Countryside Cottage Småland",
+        "price": 310000,
+        "location": "Småland",
+        "area": 100
+    }
 ]
