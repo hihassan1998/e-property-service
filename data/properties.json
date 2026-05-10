@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Modern Apartment Stockholm",
+    "price": 250000,
+    "location": "Stockholm",
+    "area": 80
+  },
+  {
+    "id": 2,
+    "title": "Villa Gothenburg",
+    "price": 450000,
+    "location": "Gothenburg",
+    "area": 140
+  },
+  {
+    "id": 3,
+    "title": "City Studio Malmö",
+    "price": 180000,
+    "location": "Malmö",
+    "area": 45
+  }
+]
