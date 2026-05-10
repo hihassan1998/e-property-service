@@ -30,6 +30,46 @@ app.get("/api/static/properties", (req, res) => {
   res.json(parsed);
 });
 
+app.get("/api/static/properties/small", (req, res) => {
+  const start = Date.now();
+
+  const data = fs.readFileSync("./data/properties-small.json", "utf-8");
+
+  const parsed = JSON.parse(data);
+
+  const end = Date.now();
+
+  res.setHeader("X-Response-Time", end - start);
+  res.json(parsed);
+});
+
+app.get("/api/static/properties/medium", (req, res) => {
+  const start = Date.now();
+
+  const data = fs.readFileSync("./data/properties-medium.json", "utf-8");
+
+  const parsed = JSON.parse(data);
+
+  const end = Date.now();
+
+  res.setHeader("X-Response-Time", end - start);
+  res.json(parsed);
+});
+
+
+app.get("/api/static/properties/large", (req, res) => {
+  const start = Date.now();
+
+  const data = fs.readFileSync("./data/properties-large.json", "utf-8");
+
+  const parsed = JSON.parse(data);
+
+  const end = Date.now();
+
+  res.setHeader("X-Response-Time", end - start);
+  res.json(parsed);
+});
+
 // Database api
 mongoose.connect(process.env.ATLAS_URI)
   .then(() => console.log("MongoDB connected"))
