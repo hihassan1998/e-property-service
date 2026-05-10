@@ -17,7 +17,7 @@ app.get('/', (req, res) => {
 
 
 // STATIC json api
-app.get("/api/static-properties", (req, res) => {
+app.get("/api/static/properties", (req, res) => {
   const start = Date.now();
 
   const data = fs.readFileSync("./data/properties.json", "utf-8");
@@ -31,8 +31,6 @@ app.get("/api/static-properties", (req, res) => {
 });
 
 // Database api
-
-
 mongoose.connect(process.env.ATLAS_URI)
   .then(() => console.log("MongoDB connected"))
   .catch(err => console.log(err));
@@ -49,15 +47,20 @@ const Property = mongoose.model("Property", PropertySchema);
 
 // database api endpoint
 
-app.get("/api/mongodb/properties", async (req, res) => {
-  const start = Date.now();
+app.get("/api/db/properties", async (req, res) => {
+  try {
+    const start = Date.now();
 
-  const data = await Property.find();
+    const data = await Property.find();
 
-  const end = Date.now();
+    const end = Date.now();
 
-  res.setHeader("X-Response-Time", end - start);
-  res.json(data);
+    res.setHeader("X-Response-Time", end - start);
+    res.json(data);
+
+  } catch (err) {
+    res.status(500).json({ error: "Database error" });
+  }
 });
 
 
